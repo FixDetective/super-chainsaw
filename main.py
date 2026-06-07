@@ -39,4 +39,5 @@ def is_balanced(brackets):
 
 
 if __name__ == "__main__":
-    print(is_balanced("{{[(])]}}"))
+    input_brackets = input("Введите скобки: ")
+    print(is_balanced(input_brackets))
